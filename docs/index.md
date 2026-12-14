@@ -96,6 +96,14 @@ hide:
 
     [:octicons-arrow-right-24: გახსნა](tools/guardx.md)
 
+-   :material-map-outline:{ .lg .middle } **ECW Linux-ის QGIS-ში**
+
+    ---
+
+    მზა სკრიპტი, რომელიც ECW ორთოფოტოს GeoTIFF-ად აქცევს: Docker-ით, ატვირთვის გარეშე.
+
+    [:octicons-arrow-right-24: გახსნა](tools/ecw-linux.md)
+
 </div>
 
 ## კოლექციები

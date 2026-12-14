@@ -91,6 +91,7 @@ nav:
   - ხელსაწყოები:
       - TwinDesk: tools/twindesk.md
       - GuardX: tools/guardx.md
+      - ECW Linux-ის QGIS-ში: tools/ecw-linux.md
   - ბმულები: links.md
   - ჯგუფები: groups.md
   - Inbox: inbox.md
