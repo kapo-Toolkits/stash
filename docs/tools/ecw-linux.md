@@ -17,7 +17,7 @@ ECW დახურული ფორმატია და Linux-ის QGIS �
 საჭიროა მხოლოდ Docker. სკრიპტი: [ecw2tif.sh](ecw2tif.sh).
 
 ```sh
-curl -LO https://ezdanapak.github.io/stash/tools/ecw2tif.sh
+curl -LO https://kapo-toolkits.github.io/stash/tools/ecw2tif.sh
 bash ecw2tif.sh orto.ecw
 ```
 
